@@ -32,7 +32,7 @@ When you click the calculation button, the calculator will tell you:
 
     Car's Total Price
     Monthly Payment
-    Interest
+
 
 Then it will add up the options you pick 
 Then it will show the cost of the vehicle
