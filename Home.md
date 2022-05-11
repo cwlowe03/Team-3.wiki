@@ -8,8 +8,6 @@ Have no fear! Our calculator will assist you.
 
 You will be able to be able to:
 
-    Enter your name & customer number
-
     Select a car type out of four options: 
          Ford Mustang
          Honda CRV
@@ -24,7 +22,7 @@ You will be able to be able to:
 Voilà!
 
 
-Then a window will pop up while you enter your name customer number and age. 
+Then a window will pop up while you enter your name, customer number and age. 
 
 Then you select a car out four options
 Has three options for the car 
