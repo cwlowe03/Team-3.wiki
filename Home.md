@@ -10,7 +10,7 @@ You will be able to be able to:
 
     Enter your name & customer number
 
-    Select a car type out of four option and their are 
+    Select a car type out of four options: 
          Ford Mustang
          Honda CRV
          Toyota Camry
