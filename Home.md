@@ -8,6 +8,8 @@ Have no fear! Our calculator will assist you.
 
 You will be able to be able to:
 
+    Enter your name & customer number
+
     Select a car type out of four option and their are 
          Ford Mustang
          Honda CRV
